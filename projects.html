@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projects | Ivan Quan</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="index.html">Ivan Quan</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a class="active" href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li>
+          <a
+            href="https://www.linkedin.com/in/ivan-quan-267035332/"
+            target="_blank"
+            rel="noopener"
+          >
+            LinkedIn
+          </a>
+        </li>
+      </ul>
+      <button id="themeBtn" class="btn" type="button">Toggle Theme</button>
+    </nav>
+  </header>
+
+  <main id="main" class="container">
+    <section>
+      <h1>Projects</h1>
+      <p class="kicker">Use the filter to explore projects by category.</p>
+
+      <label for="filterSelect">Filter projects</label>
+      <select id="filterSelect">
+        <option value="all">All</option>
+        <option value="data">Data / ML</option>
+        <option value="web">Web / UI</option>
+      </select>
+    </section>
+
+    <section class="grid-3" aria-label="Project list">
+      <article class="card" data-tag="data">
+        <h2>LSTM Price Prediction</h2>
+        <p>Built a time-series model pipeline with tuning and evaluation.</p>
+        <img
+          src="images/project1.png"
+          srcset="images/project1.png 1x, images/project1@2x.png 2x"
+          width="640"
+          height="360"
+          alt="Screenshot of the LSTM price prediction project"
+        />
+        <p class="kicker"><span class="tag">Python</span><span class="tag">ML</span></p>
+      </article>
+
+      <article class="card" data-tag="web">
+        <h2>Interactive Portfolio UI</h2>
+        <p>Responsive layout using semantic HTML, Grid, and Flexbox.</p>
+        <img
+          src="images/project2.png"
+          srcset="images/project2.png 1x, images/project2@2x.png 2x"
+          width="640"
+          height="360"
+          alt="Screenshot of an interactive web UI project"
+        />
+        <p class="kicker"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span></p>
+      </article>
+
+      <article class="card" data-tag="web">
+        <h2>Design System Study</h2>
+        <p>Created consistent components and spacing rules for readability.</p>
+        <img
+          src="images/project2.png"
+          srcset="images/project2.png 1x, images/project2@2x.png 2x"
+          width="640"
+          height="360"
+          alt="Screenshot representing a design system study"
+        />
+        <p class="kicker"><span class="tag">UI</span><span class="tag">Accessibility</span></p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      © <span id="year"></span> Ivan Quan ·
+      <a
+        href="https://www.linkedin.com/in/ivan-quan-267035332/"
+        target="_blank"
+        rel="noopener"
+      >
+        LinkedIn
+      </a>
+    </p>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
+
